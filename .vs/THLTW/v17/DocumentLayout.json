@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\THLTW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\thltw.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\thltw.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\thltw.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\thltw.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Migrations\\20260319031256_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:THLTW\\Migrations\\20260319031256_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|c:\\users\\administrator\\source\\repos\\thltw\\thltw\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEF0837-A159-424E-B71D-C45C6E6E17C8}|THLTW\\THLTW.csproj|solutionrelative:thltw\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "THLTW",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\THLTW.csproj",
+              "RelativeDocumentMoniker": "THLTW\\THLTW.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\THLTW.csproj",
+              "RelativeToolTip": "THLTW\\THLTW.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-19T03:59:23.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "THLTW\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "THLTW\\Controllers\\CategoriesController.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAAwFkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:51:37.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "THLTW\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "THLTW\\Views\\Product\\Update.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T03:39:26.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Display.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Display.cshtml",
+              "RelativeDocumentMoniker": "THLTW\\Views\\Product\\Display.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Display.cshtml",
+              "RelativeToolTip": "THLTW\\Views\\Product\\Display.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T03:38:48.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "THLTW\\Views\\Product\\Add.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "THLTW\\Views\\Product\\Add.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAAAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T03:37:56.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "THLTW\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "THLTW\\Views\\Product\\Index.cshtml",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAAAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T03:36:27.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "THLTW\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "THLTW\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAAG4AAAAAAAAAAAAAwHoAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:33:40.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "THLTW",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\THLTW.csproj",
+              "RelativeDocumentMoniker": "THLTW\\THLTW.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\THLTW.csproj",
+              "RelativeToolTip": "THLTW\\THLTW.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-19T03:13:30.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "THLTW\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "THLTW\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T03:40:09.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Program.cs",
+              "RelativeDocumentMoniker": "THLTW\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Program.cs",
+              "RelativeToolTip": "THLTW\\Program.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAYwCMAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:11:24.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EFCategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\EFCategoryRepository.cs",
+              "RelativeDocumentMoniker": "THLTW\\Repositories\\EFCategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\EFCategoryRepository.cs",
+              "RelativeToolTip": "THLTW\\Repositories\\EFCategoryRepository.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAcwC0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:15:58.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "THLTW\\Repositories\\EFProductRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\EFProductRepository.cs",
+              "RelativeToolTip": "THLTW\\Repositories\\EFProductRepository.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAA7wBAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:15:42.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "THLTW\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "THLTW\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:14:50.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "THLTW\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "THLTW\\Repositories\\IProductRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:14:34.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260319031256_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Migrations\\20260319031256_Initial.cs",
+              "RelativeDocumentMoniker": "THLTW\\Migrations\\20260319031256_Initial.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Migrations\\20260319031256_Initial.cs",
+              "RelativeToolTip": "THLTW\\Migrations\\20260319031256_Initial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:12:56.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\appsettings.json",
+              "RelativeDocumentMoniker": "THLTW\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\appsettings.json",
+              "RelativeToolTip": "THLTW\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAB2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T03:12:08.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "THLTW\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "THLTW\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:10:15.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "THLTW\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\ProductImage.cs",
+              "RelativeToolTip": "THLTW\\Models\\ProductImage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:10:01.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "THLTW\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\Category.cs",
+              "RelativeToolTip": "THLTW\\Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:09:46.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "THLTW\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\THLTW\\THLTW\\Models\\Product.cs",
+              "RelativeToolTip": "THLTW\\Models\\Product.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAAAA8AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:09:31.681Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
