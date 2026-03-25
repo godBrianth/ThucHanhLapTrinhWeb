@@ -76,8 +76,7 @@ namespace THLTW.Controllers
             }
             return View(category);
         }
-        [
-        HttpPost, ActionName("DeleteConfirmed")]
+        [HttpPost, ActionName("DeleteConfirmed")]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
             var category = await _categoryRepository.GetByIdAsync(id);

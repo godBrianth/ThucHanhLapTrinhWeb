@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap5")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("THLTW")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7597ac8341363fd1de1b7d315a42806c54918fe0")]
 [assembly: System.Reflection.AssemblyProductAttribute("THLTW")]
 [assembly: System.Reflection.AssemblyTitleAttribute("THLTW")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
